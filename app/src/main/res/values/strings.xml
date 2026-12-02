@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gemini Phone Agent</string>
+    <string name="accessibility_service_label">Gemini Phone Agent</string>
+    <string name="accessibility_service_description">Personal AI assistant service that reads screen elements and performs tap, scroll, and typing actions until your voice command goal is met.</string>
+</resources>
